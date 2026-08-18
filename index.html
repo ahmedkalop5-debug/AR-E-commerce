@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="AR — Wide Leg Sweatpants. Premium comfort, clean fit."
+    >
+
+    <meta name="theme-color" content="#171614">
+
+    <title>AR — Wide Leg</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Reem+Kufi:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Tailwind Output -->
+    <link rel="stylesheet" href="./src/output.css">
+
+</head>
+
+<body class="bg-[#FBF9F5] text-[#171614] antialiased">
+
+    <!-- ========================= -->
+    <!-- HEADER -->
+    <!-- ========================= -->
+
+    <header
+        id="header"
+        class="sticky top-0 z-50 border-b border-[#E5E0D8] bg-[#FBF9F5]/85 backdrop-blur-xl"
+    >
+
+        <div
+            class="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-10"
+        >
+
+            <!-- Logo -->
+            <a
+                href="#hero"
+                class="group flex items-center"
+                aria-label="AR"
+            >
+
+                <img
+                    src="./img/photo.png"
+                    alt="AR Logo"
+                    class="h-11 w-11 object-contain transition duration-500 ease-out group-hover:scale-110 group-hover:-rotate-3"
+                >
+
+            </a>
+
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden items-center gap-8 md:flex">
+
+                <a
+                    href="#customizer"
+                    class="text-sm font-semibold transition-colors duration-300 hover:text-[#C86D51]"
+                >
+                    اختر المنتج
+                </a>
+
+                <button
+                    type="button"
+                    data-modal="shipping"
+                    class="text-sm font-semibold transition-colors duration-300 hover:text-[#C86D51]"
+                >
+                    الشحن
+                </button>
+
+                <button
+                    type="button"
+                    data-modal="returns"
+                    class="text-sm font-semibold transition-colors duration-300 hover:text-[#C86D51]"
+                >
+                    الاستبدال والاسترجاع
+                </button>
+
+            </nav>
+
+
+            <!-- Brand -->
+            <span
+                class="font-['Reem_Kufi'] text-xl font-bold tracking-[0.25em]"
+            >
+                AR
+            </span>
+
+        </div>
+
+    </header>
+
+
+    <!-- ========================= -->
+    <!-- MAIN -->
+    <!-- ========================= -->
+
+    <main id="main">
+
+
+        <!-- ========================= -->
+        <!-- HERO -->
+        <!-- ========================= -->
+
+        <section
+            id="hero"
+            class="grid min-h-[calc(100svh-4rem)] grid-cols-1 md:grid-cols-2"
+        >
+
+            <!-- Hero Image -->
+            <div
+                class="group relative min-h-[55svh] overflow-hidden md:min-h-[calc(100svh-4rem)]"
+            >
+
+                <img
+                    src="./img/photo-1687825499230-3f06de41f015-3.png"
+                    alt="AR Wide Leg Sweatpants"
+                    class="h-full w-full object-cover transition duration-1000 ease-out group-hover:scale-105"
+                >
+
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"
+                ></div>
+
+            </div>
+
+
+            <!-- Hero Content -->
+            <div
+                class="flex items-center px-6 py-14 sm:px-10 lg:px-20"
+            >
+
+                <div class="max-w-xl">
+
+                    <p
+                        class="mb-4 text-sm font-bold tracking-[0.15em] text-[#C86D51]"
+                    >
+                        COMFORT / FORM / AR
+                    </p>
+
+
+                    <h1
+                        class="font-['Reem_Kufi'] text-[25vw] leading-[0.75] tracking-[-0.06em] sm:text-[20vw] md:text-[10vw]"
+                    >
+                        AR
+                    </h1>
+
+
+                    <h2
+                        class="mt-6 text-3xl font-extrabold sm:text-4xl md:text-5xl"
+                    >
+                        Wide Leg
+                    </h2>
+
+
+                    <p
+                        class="mt-5 max-w-lg text-base leading-8 text-[#787570] sm:text-lg"
+                    >
+                        بنطلون ويد ليج بقصة واسعة وانسيابية، مصمم للراحة
+                        والحركة مع شكل نظيف يناسب كل إطلالة.
+                    </p>
+
+
+                    <!-- Price -->
+                    <div class="mt-8 flex items-end gap-3">
+
+                        <span
+                            id="heroPrice"
+                            class="text-4xl font-extrabold sm:text-5xl"
+                        >
+                            650 ج.م
+                        </span>
+
+                        <span
+                            id="heroOldPrice"
+                            class="text-lg font-semibold text-[#787570] line-through"
+                        >
+                            1000 ج.م
+                        </span>
+
+                    </div>
+
+
+                    <!-- CTA -->
+                    <a
+                        href="#customizer"
+                        class="group mt-8 inline-flex items-center gap-4 bg-[#171614] px-7 py-4 font-bold text-white transition duration-300 hover:-translate-y-1 hover:bg-[#C86D51] hover:text-[#171614]"
+                    >
+
+                        <span>
+                            اطلب الآن
+                        </span>
+
+                        <span
+                            class="transition duration-300 group-hover:translate-y-1"
+                        >
+                            ↓
+                        </span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- GALLERY -->
+        <!-- ========================= -->
+
+        <section
+            id="gallery"
+            class="overflow-hidden py-16 md:py-24"
+        >
+
+            <div class="mb-8 px-5 sm:px-8 lg:px-10">
+
+                <p
+                    class="text-sm font-bold tracking-[0.15em] text-[#C86D51]"
+                >
+                    THE DETAILS
+                </p>
+
+                <h2
+                    class="mt-2 text-3xl font-extrabold sm:text-4xl md:text-5xl"
+                >
+                    Product Gallery
+                </h2>
+
+            </div>
+
+
+            <div
+                class="flex snap-x gap-4 overflow-x-auto px-5 pb-4 sm:px-8 lg:px-10"
+            >
+
+                <div class="group relative aspect-[3/4] w-[78vw] shrink-0 snap-start overflow-hidden sm:w-[52vw] md:w-[30vw]">
+                    <img
+                        src="./img/photo-1663593185972-4c3d2c1b9535.png"
+                        alt="AR product detail"
+                        class="h-full w-full object-cover transition duration-700 ease-out group-hover:scale-110"
+                    >
+                </div>
+
+                <div class="group relative aspect-[3/4] w-[78vw] shrink-0 snap-start overflow-hidden sm:w-[52vw] md:w-[30vw]">
+                    <img
+                        src="./img/photo-1687825499230-3f06de41f015-3.png"
+                        alt="AR product detail"
+                        class="h-full w-full object-cover transition duration-700 ease-out group-hover:scale-110"
+                    >
+                </div>
+
+                <div class="group relative aspect-[3/4] w-[78vw] shrink-0 snap-start overflow-hidden sm:w-[52vw] md:w-[30vw]">
+                    <img
+                        src="./img/photo-1736269679172-b4a68db7c688.png"
+                        alt="AR product detail"
+                        class="h-full w-full object-cover transition duration-700 ease-out group-hover:scale-110"
+                    >
+                </div>
+
+                <div class="group relative aspect-[3/4] w-[78vw] shrink-0 snap-start overflow-hidden sm:w-[52vw] md:w-[30vw]">
+                    <img
+                        src="./img/WhatsApp Image 2026-08-08 at 5.27.25 AM.jpeg"
+                        alt="AR product detail"
+                        class="h-full w-full object-cover transition duration-700 ease-out group-hover:scale-110"
+                    >
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- OFFERS -->
+        <!-- ========================= -->
+
+        <section
+            id="offers"
+            class="border-y border-[#E5E0D8] bg-[#F3EEE7]/40 py-16"
+        >
+
+            <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+
+                <div class="mb-10 text-center">
+
+                    <p class="text-sm font-bold tracking-[0.15em] text-[#C86D51]">
+                        OFFERS
+                    </p>
+
+                    <h2 class="mt-2 text-3xl font-extrabold sm:text-4xl">
+                        Buy more, save more
+                    </h2>
+
+                </div>
+
+
+                <div
+                    id="priceGrid"
+                    class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5"
+                >
+                    <!-- JavaScript will generate offers -->
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- CUSTOMIZER -->
+        <!-- ========================= -->
+
+        <section
+            id="customizer"
+            class="py-16 md:py-24"
+        >
+
+            <div class="mx-auto max-w-4xl px-5 sm:px-8 lg:px-10">
+
+                <div class="mb-10 text-center">
+
+                    <p class="text-sm font-bold tracking-[0.15em] text-[#C86D51]">
+                        CUSTOMIZE
+                    </p>
+
+                    <h2 class="mt-2 text-3xl font-extrabold sm:text-4xl md:text-5xl">
+                        Choose color & size
+                    </h2>
+
+                    <p class="mt-3 text-sm font-semibold text-[#787570]">
+                        العدد المختار:
+                        <span
+                            id="piecesLabel"
+                            class="text-[#171614]"
+                        >
+                            1 قطعة
+                        </span>
+                    </p>
+
+                </div>
+
+
+                <div
+                    id="piecesContainer"
+                    class="space-y-5"
+                >
+                    <!-- JavaScript will generate pieces -->
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- CHECKOUT -->
+        <!-- ========================= -->
+
+        <section
+            id="checkout"
+            class="border-t border-[#E5E0D8] bg-[#F3EEE7]/40 py-16 md:py-24"
+        >
+
+            <div class="mx-auto max-w-3xl px-5 sm:px-8">
+
+                <div class="border border-[#E5E0D8] bg-[#FBF9F5] p-6 shadow-xl sm:p-10 md:p-12">
+
+                    <div class="mb-9 text-center">
+
+                        <p class="text-sm font-bold tracking-[0.15em] text-[#C86D51]">
+                            CHECKOUT
+                        </p>
+
+                        <h2 class="mt-2 text-3xl font-extrabold sm:text-4xl">
+                            بيانات التوصيل
+                        </h2>
+
+                    </div>
+
+
+                    <form
+                        id="orderForm"
+                        class="space-y-5"
+                    >
+
+                        <div class="grid gap-5 sm:grid-cols-2">
+
+                            <div>
+
+                                <label
+                                    for="customerName"
+                                    class="mb-2 block text-sm font-bold"
+                                >
+                                    الاسم الكامل
+                                </label>
+
+                                <input
+                                    id="customerName"
+                                    type="text"
+                                    required
+                                    placeholder="اكتب اسمك"
+                                    class="w-full border border-[#E5E0D8] bg-[#F3EEE7]/30 px-4 py-3 outline-none transition focus:border-[#171614]"
+                                >
+
+                            </div>
+
+
+                            <div>
+
+                                <label
+                                    for="customerPhone"
+                                    class="mb-2 block text-sm font-bold"
+                                >
+                                    رقم الهاتف
+                                </label>
+
+                                <input
+                                    id="customerPhone"
+                                    type="tel"
+                                    required
+                                    placeholder="010xxxxxxxx"
+                                    class="w-full border border-[#E5E0D8] bg-[#F3EEE7]/30 px-4 py-3 outline-none transition focus:border-[#171614]"
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <div>
+
+                            <label
+                                for="customerAddress"
+                                class="mb-2 block text-sm font-bold"
+                            >
+                                العنوان بالتفصيل
+                            </label>
+
+                            <textarea
+                                id="customerAddress"
+                                rows="4"
+                                required
+                                placeholder="المحافظة، المدينة، الشارع..."
+                                class="w-full resize-none border border-[#E5E0D8] bg-[#F3EEE7]/30 px-4 py-3 outline-none transition focus:border-[#171614]"
+                            ></textarea>
+
+                        </div>
+
+
+                        <!-- Order Summary -->
+
+                        <div class="border border-dashed border-[#E5E0D8] p-4">
+
+                            <div class="flex justify-between gap-4 text-sm">
+                                <span>قيمة المنتجات</span>
+                                <strong id="summaryProducts">650 ج.م</strong>
+                            </div>
+
+                            <div class="mt-2 flex justify-between gap-4 text-sm">
+                                <span>الشحن</span>
+                                <strong>60 ج.م</strong>
+                            </div>
+
+                            <div class="mt-3 flex justify-between border-t border-[#E5E0D8] pt-3">
+                                <span class="font-bold">الإجمالي</span>
+                                <strong id="summaryTotal">
+                                    710 ج.م
+                                </strong>
+                            </div>
+
+                        </div>
+
+
+                        <button
+                            type="submit"
+                            class="w-full bg-[#171614] py-4 font-bold text-white transition duration-300 hover:-translate-y-0.5 hover:bg-[#C86D51] hover:text-[#171614]"
+                        >
+                            تأكيد الطلب عبر WhatsApp
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- REVIEWS -->
+        <!-- ========================= -->
+
+        <section
+            id="reviews"
+            class="border-t border-[#E5E0D8] py-16 md:py-24"
+        >
+
+            <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+
+                <div class="mb-10">
+
+                    <p class="text-sm font-bold tracking-[0.15em] text-[#C86D51]">
+                        REVIEWS
+                    </p>
+
+                    <h2 class="mt-2 text-3xl font-extrabold sm:text-4xl md:text-5xl">
+                        آراء العملاء
+                    </h2>
+
+                </div>
+
+
+                <div class="grid gap-4 md:grid-cols-3">
+
+                    <article class="border border-[#E5E0D8] bg-[#F3EEE7]/30 p-6 sm:p-8">
+                        <div class="mb-3 text-[#C86D51]">★★★★★</div>
+                        <p class="leading-8">
+                            "الخامة مريحة والقصة شكلها شيك جدًا."
+                        </p>
+                        <strong class="mt-5 block">Customer 01</strong>
+                    </article>
+
+
+                    <article class="border border-[#E5E0D8] bg-[#F3EEE7]/30 p-6 sm:p-8">
+                        <div class="mb-3 text-[#C86D51]">★★★★★</div>
+                        <p class="leading-8">
+                            "الـ fit مظبوط واللون مطابق للاختيار."
+                        </p>
+                        <strong class="mt-5 block">Customer 02</strong>
+                    </article>
+
+
+                    <article class="border border-[#E5E0D8] bg-[#F3EEE7]/30 p-6 sm:p-8">
+                        <div class="mb-3 text-[#C86D51]">★★★★★</div>
+                        <p class="leading-8">
+                            "طلبت أكتر من قطعة وكل الاختيارات وصلت مظبوطة."
+                        </p>
+                        <strong class="mt-5 block">Customer 03</strong>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ========================= -->
+    <!-- BOTTOM BAR -->
+    <!-- ========================= -->
+
+    <div
+        class="fixed bottom-0 left-0 right-0 z-40 border-t border-white/10 bg-[#171614] px-4 py-3 text-white shadow-2xl sm:px-6"
+    >
+
+        <div class="mx-auto flex max-w-7xl items-center justify-between gap-3">
+
+            <div class="flex items-center gap-3">
+
+                <div>
+
+                    <span class="block text-[10px] font-bold uppercase tracking-wider text-[#C86D51]">
+                        Total
+                    </span>
+
+                    <strong
+                        id="bottomTotal"
+                        class="block text-lg sm:text-2xl"
+                    >
+                        710 ج.م
+                    </strong>
+
+                </div>
+
+
+                <div class="flex items-center gap-3 rounded-lg bg-white/10 px-3 py-1.5">
+
+                    <button
+                        id="minusBtn"
+                        type="button"
+                        class="px-1 text-xl font-bold"
+                    >
+                        −
+                    </button>
+
+                    <span
+                        id="bottomPieces"
+                        class="text-sm font-bold"
+                    >
+                        1
+                    </span>
+
+                    <button
+                        id="plusBtn"
+                        type="button"
+                        class="px-1 text-xl font-bold"
+                    >
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <a
+                href="#checkout"
+                class="bg-[#C86D51] px-4 py-3 text-xs font-extrabold text-[#171614] transition hover:bg-white sm:px-6 sm:text-sm"
+            >
+                أكمل الطلب
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- ========================= -->
+    <!-- FOOTER -->
+    <!-- ========================= -->
+
+    <footer class="mb-16 border-t border-white/10 bg-[#171614] px-5 py-10 text-white">
+
+        <div
+            class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 text-center sm:flex-row"
+        >
+
+            <span class="font-['Reem_Kufi'] text-xl font-bold">
+                AR
+            </span>
+
+            <p class="text-xs text-white/60">
+                © 2026 AR. All rights reserved.
+            </p>
+
+            <a
+                href="#hero"
+                class="text-sm font-bold text-[#C86D51] transition hover:text-white"
+            >
+                ↑ العودة للأعلى
+            </a>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="./src/app.js"></script>
+
+</body>
+</html>
